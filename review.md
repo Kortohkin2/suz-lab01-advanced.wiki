@@ -1,6 +1,6 @@
 # Проверка и изменения
 
-[На главную](wiki) | [Источники](sources) | [Знания](knowledge)
+[На главную](https://github.com/Kortohkin2/suz-lab01-advanced/wiki) | [Источники](sources) | [Знания](knowledge)
 
 ## 1. Задания для взаимной проверки
 
