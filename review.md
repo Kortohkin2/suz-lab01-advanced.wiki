@@ -1,6 +1,6 @@
 # Проверка и изменения
 
-[На главную](https://github.com/WizardScope/cs2wikinew/wiki) | [Источники](https://github.com/WizardScope/cs2wikinew/wiki/sources) | [Знания](https://github.com/WizardScope/cs2wikinew/wiki/knowledge)
+[На главную](wiki) | [Источники](sources) | [Знания](knowledge)
 
 ## 1. Задания для взаимной проверки
 
