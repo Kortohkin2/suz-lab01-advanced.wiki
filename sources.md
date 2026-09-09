@@ -1,6 +1,6 @@
 # Правила и источники
 
-[На главную](wiki)
+[На главную](https://github.com/Kortohkin2/suz-lab01-advanced/wiki)
 
 ## 1. Правила и условия применения
 
