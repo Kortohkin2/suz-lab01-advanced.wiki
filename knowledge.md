@@ -1,6 +1,6 @@
 # Знания и решения (Hearthstone)
 
-[На главную](wiki) | [Источники](sources) | [Проверка](review)
+[На главную](https://github.com/Kortohkin2/suz-lab01-advanced/wiki) | [Источники](sources) | [Проверка](review)
 
 ---
 
